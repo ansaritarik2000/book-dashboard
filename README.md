@@ -26,6 +26,10 @@ This project allows users to perform **CRUD operations** (Create, Read, Update, 
 - **React Router** (routing)  
 
 ---
+🔹 Author
+
+👤 Tarik Ansari (React.js Developer Candidate)
+📧 ansaritarik711@gmail.com
 
 ## 🔹 Installation & Setup
 
@@ -39,3 +43,5 @@ This project allows users to perform **CRUD operations** (Create, Read, Update, 
 
 3. start development
     npm run dev
+
+⚠️ Note: crudcrud.com endpoints are valid only for 24 hours.
